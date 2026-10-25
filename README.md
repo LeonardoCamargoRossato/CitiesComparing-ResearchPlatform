@@ -70,3 +70,9 @@ The folders are already included in this project. The source code references the
 V0 is a local/static frontend architecture. The Python computational backend will be integrated in future versions.
 
 The current Python Engine / API page is documentation-only; no backend is required for V0 navigation or build.
+
+## Related Portfolios
+
+**Personal Technical Portfolio:** https://leonardocamargorossato.github.io/LCR-SolutionsArchitecture-IA-Quantum/#/
+
+**Cities Comparing Research Platform:** https://leonardocamargorossato.github.io/CitiesComparing_ResearchPlatform/
