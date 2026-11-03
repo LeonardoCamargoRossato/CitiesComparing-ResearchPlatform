@@ -4,9 +4,9 @@ V0 of a local/static research platform for organizing and presenting research in
 
 ## Live Research Platform
 
-https://leonardocamargorossato.github.io/CitiesComparing_ResearchPlatform/
+https://leonardocamargorossato.github.io/CitiesComparing-ResearchPlatform/
 
-Repository: https://github.com/LeonardoCamargoRossato/CitiesComparing_ResearchPlatform
+Repository: https://github.com/LeonardoCamargoRossato/CitiesComparing-ResearchPlatform
 
 ## Stack
 
@@ -29,7 +29,7 @@ npm run dev
 npm run build
 ```
 
-The Vite `base` is configured as `/CitiesComparing_ResearchPlatform/` and routing uses `HashRouter`, matching the GitHub Pages project-site path.
+The Vite `base` is configured as `/CitiesComparing-ResearchPlatform/` and routing uses `HashRouter`, matching the GitHub Pages project-site path.
 
 ## Deployment
 
@@ -38,10 +38,10 @@ GitHub Actions builds the Vite application and deploys `dist/` to the repository
 The expected public routes retain hash-based navigation, for example:
 
 ```text
-https://leonardocamargorossato.github.io/CitiesComparing_ResearchPlatform/#/research
-https://leonardocamargorossato.github.io/CitiesComparing_ResearchPlatform/#/toolkit
-https://leonardocamargorossato.github.io/CitiesComparing_ResearchPlatform/#/notebooks
-https://leonardocamargorossato.github.io/CitiesComparing_ResearchPlatform/#/about
+https://leonardocamargorossato.github.io/CitiesComparing-ResearchPlatform/#/research
+https://leonardocamargorossato.github.io/CitiesComparing-ResearchPlatform/#/toolkit
+https://leonardocamargorossato.github.io/CitiesComparing-ResearchPlatform/#/notebooks
+https://leonardocamargorossato.github.io/CitiesComparing-ResearchPlatform/#/about
 ```
 
 ## Pages
@@ -75,4 +75,4 @@ The current Python Engine / API page is documentation-only; no backend is requir
 
 **Personal Technical Portfolio:** https://leonardocamargorossato.github.io/LCR-SolutionsArchitecture-IA-Quantum/#/
 
-**Cities Comparing Research Platform:** https://leonardocamargorossato.github.io/CitiesComparing_ResearchPlatform/
+**Cities Comparing Research Platform:** https://leonardocamargorossato.github.io/CitiesComparing-ResearchPlatform/
