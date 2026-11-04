@@ -14,7 +14,7 @@ export default function Footer() {
           <Link to="/research">Pesquisa</Link>
           <Link to="/notebooks">Notebooks</Link>
           <a href="https://leonardocamargorossato.github.io/LCR-SolutionsArchitecture-IA-Quantum/#/" target="_blank" rel="noreferrer">Portfólio</a>
-          <a href="https://github.com/LeonardoCamargoRossato/CitiesComparing_ResearchPlatform" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://github.com/LeonardoCamargoRossato/CitiesComparing-ResearchPlatform" target="_blank" rel="noreferrer">GitHub</a>
           <Link to="/engine">Arquitetura / Roadmap</Link>
           <Link to="/about">Sobre</Link>
         </div>
