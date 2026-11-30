@@ -1,5 +1,7 @@
 # Cities Comparing Research Platform
 
+**[Open Cities Comparing Research Platform](https://leonardocamargorossato.github.io/CitiesComparing-ResearchPlatform/)**
+
 V0 of a local/static research platform for organizing and presenting research in Econophysics, Visual Analytics and Data Science.
 
 ## Live Research Platform
