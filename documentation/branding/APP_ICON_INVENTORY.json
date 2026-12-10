@@ -1,0 +1,43 @@
+{
+  "asset_id": "app-icon",
+  "app": "Cities Comparison",
+  "purpose": "Browser favicon and mobile home-screen shortcut",
+  "source": "public/cities-comparing-icon.png",
+  "origin": "Existing repository identity; preserved and resized",
+  "approval": "Implementation and publication requested by owner; visual acceptance pending",
+  "access": "public",
+  "consumers": [
+    "index.html",
+    "public/manifest.webmanifest"
+  ],
+  "derivatives": [
+    {
+      "path": "public/assets/branding/app-icon/Icon32-v1.png",
+      "sha256": "597832e4536775b118121f2509afa7e64b451f98711f74eff71cdacfb3a9fe44"
+    },
+    {
+      "path": "public/assets/branding/app-icon/Icon48-v1.png",
+      "sha256": "9930af5ba4a7ef0a07bcdf80f505aaaee31fd7196651624a163fb8c1d345e16e"
+    },
+    {
+      "path": "public/assets/branding/app-icon/Icon180-v1.png",
+      "sha256": "ef4793cbfe5621abb3de1c01bf0e89bb612d114004774e536700b4ed46c55eb6"
+    },
+    {
+      "path": "public/assets/branding/app-icon/Icon192-v1.png",
+      "sha256": "0650bed740ad23d6d581e27d810e9eb278fe0794bff39ce0cc5f5236680a20de"
+    },
+    {
+      "path": "public/assets/branding/app-icon/Icon512-v1.png",
+      "sha256": "ce652ffbfafd33fc85f1f6e1fed98d4d90c8e5eea028e4c80e9cf9ca6428399a"
+    },
+    {
+      "path": "public/assets/branding/app-icon/IconMaskable512-v1.png",
+      "sha256": "3858ba71226fbc461903c04afd7f1d4d888ef6025a3c3094c5a26b55233eb103"
+    },
+    {
+      "path": "public/assets/branding/app-icon/Favicon-v1.ico",
+      "sha256": "43f32d30323782b1989b5acfca4952b4f733306f65dfef36d39f5d4beb295f1c"
+    }
+  ]
+}
